@@ -20,7 +20,7 @@ jobs:
        - name: Install libraries
          run: pip install pandas numpy scikit-learn
 
-       - name: run PCA program
+       - name: Run PCA program
          run: python pca_validation.py
 
        - name: upload PCA output
