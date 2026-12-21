@@ -26,5 +26,5 @@ jobs:
        - name: upload PCA output
          uses: actions/upload-artifact@v4
          with:
-          name: PCA-output
+          name: PCA-Output
           path: pca_output.csv
